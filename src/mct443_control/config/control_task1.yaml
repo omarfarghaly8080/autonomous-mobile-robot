@@ -1,0 +1,15 @@
+motion_controller:
+  ros__parameters:
+    use_sim_time: true
+    target_speed_mps: 0.38
+    avoid_speed_mps: 0.23
+    sensor_timeout_sec: 1.2
+    emergency_distance_m: 0.16
+
+task_state_machine:
+  ros__parameters:
+    use_sim_time: true
+    task: task1
+    finish_x_m: 10.0
+    trigger_distance_m: 1.05
+    clear_distance_m: 1.2

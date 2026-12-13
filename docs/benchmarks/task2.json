@@ -1,0 +1,20 @@
+{
+  "task": 2,
+  "completed": true,
+  "controller_finished": true,
+  "completion_time_sim_sec": 29.16,
+  "last_ground_truth_xy_m": [
+    10.00489506998068,
+    -5.9015564952207334e-05
+  ],
+  "lateral_rmse_m": 0.04983887618139735,
+  "lateral_max_m": 0.19960830724648695,
+  "obstacles_contacted": [],
+  "collision_count": 0,
+  "outer_boundary_violation_count": 0,
+  "lane_changes": [
+    "CHANGE_LEFT_LANE",
+    "CHANGE_RIGHT_LANE"
+  ],
+  "pose_samples": 1459
+}

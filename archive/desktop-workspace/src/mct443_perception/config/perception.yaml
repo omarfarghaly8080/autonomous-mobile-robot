@@ -1,0 +1,19 @@
+lane_detector:
+  ros__parameters:
+    use_sim_time: true
+    image_topic: /camera/image
+    lane_state_topic: /perception/lane_state
+    debug_image_topic: /perception/lane_debug
+    roi_top_ratio: 0.55
+    black_threshold: 80
+    lane_width_px_nominal: 120
+    px_to_m: 0.003
+    min_contour_area: 50
+
+obstacle_detector:
+  ros__parameters:
+    use_sim_time: true
+    scan_topic: /ultrasonic/scan
+    obstacle_topic: /perception/obstacle_state
+    distance_threshold_m: 1.5
+    min_valid_range_m: 0.03

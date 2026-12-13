@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="mct443_task2">
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="ground_plane"><static>true</static><link name="link">
+      <collision name="collision"><geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry></collision>
+      <visual name="visual"><geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry><material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+    </link></model>
+    <!-- Task 2: two lanes, 40 cm each. lane centers: right y=0.0, left y=0.4 -->
+    <model name="lane_r_outer">
+      <static>true</static><pose>5 -0.2 0.003 0 0 0</pose><link name="link">
+        <visual><geometry><box size="10 0.02 0.004"/></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <collision><geometry><box size="10 0.02 0.004"/></geometry></collision>
+      </link></model>
+    <model name="lane_divider">
+      <static>true</static><pose>5 0.2 0.003 0 0 0</pose><link name="link">
+        <visual><geometry><box size="10 0.02 0.004"/></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <collision><geometry><box size="10 0.02 0.004"/></geometry></collision>
+      </link></model>
+    <model name="lane_l_outer">
+      <static>true</static><pose>5 0.6 0.003 0 0 0</pose><link name="link">
+        <visual><geometry><box size="10 0.02 0.004"/></geometry><material><ambient>0.02 0.02 0.02 1</ambient><diffuse>0.02 0.02 0.02 1</diffuse></material></visual>
+        <collision><geometry><box size="10 0.02 0.004"/></geometry></collision>
+      </link></model>
+    <!-- Obstacles: right lane 4 m; left lane 8 m -->
+<model name="obstacle_right_4m">
+      <static>true</static>
+      <pose>4.0 0.0 0.25 0 0 0</pose>
+      <link name="link">
+        <visual><geometry><box size="0.28 0.28 0.5"/></geometry><material><ambient>1 0.45 0.05 1</ambient><diffuse>1 0.45 0.05 1</diffuse></material></visual>
+        <collision><geometry><box size="0.28 0.28 0.5"/></geometry></collision>
+      </link>
+    </model>
+<model name="obstacle_left_8m">
+      <static>true</static>
+      <pose>8.0 0.4 0.25 0 0 0</pose>
+      <link name="link">
+        <visual><geometry><box size="0.28 0.28 0.5"/></geometry><material><ambient>1 0.45 0.05 1</ambient><diffuse>1 0.45 0.05 1</diffuse></material></visual>
+        <collision><geometry><box size="0.28 0.28 0.5"/></geometry></collision>
+      </link>
+    </model>
+  </world>
+</sdf>

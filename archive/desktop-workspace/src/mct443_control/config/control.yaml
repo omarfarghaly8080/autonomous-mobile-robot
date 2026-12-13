@@ -1,0 +1,37 @@
+motion_controller:
+  ros__parameters:
+    use_sim_time: true
+    cmd_topic: /model/mct443_amr/cmd_vel
+    pose_topic: /odom
+    imu_topic: /imu
+    lane_topic: /perception/lane_state
+    obstacle_topic: /perception/obstacle_state
+    task_state_topic: /task/state
+    target_speed_mps: 0.45
+    avoid_speed_mps: 0.28
+    kp_lateral: 2.2
+    ki_lateral: 0.0
+    kd_lateral: 0.12
+    kp_heading: 1.6
+    lane_center_offset_right_m: 0.0
+    lane_center_offset_left_m: 0.4
+    lane_change_rate_mps: 0.35
+    max_steer_z: 1.2
+    max_linear_x: 0.6
+    obstacle_slow_distance_m: 0.9
+    obstacle_trigger_distance_m: 0.55
+    obstacle_cooldown_sec: 2.0
+
+task_state_machine:
+  ros__parameters:
+    use_sim_time: true
+    odom_topic: /odom
+    obstacle_topic: /perception/obstacle_state
+    task_state_topic: /task/state
+    task: task2
+    right_lane_y_m: 0.0
+    left_lane_y_m: 0.4
+    obstacle1_x_m: 4.0
+    obstacle2_x_m: 8.0
+    trigger_distance_m: 0.65
+    finish_x_m: 9.7
