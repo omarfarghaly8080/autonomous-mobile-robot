@@ -1,0 +1,8 @@
+RobotSecrets.h
+.pio/
+.vscode/
+__pycache__/
+.venv/
+*.bin
+*.elf
+*.log

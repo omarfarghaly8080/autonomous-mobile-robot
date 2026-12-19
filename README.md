@@ -1,5 +1,7 @@
 # MCT443s Autonomous Mobile Robot Simulation
 
+**Physical robot** · [Operating guide, wiring, calibration and troubleshooting](hardware/README.md) · [Host firmware](hardware/CarHost/) · [Camera firmware](hardware/CameraNow/)
+
 ROS 2 Lyrical and Gazebo Jetty simulate a differential-drive robot on two 10 m tracks. Task 1 follows black tape along a single 0.40 m lane. Task 2 starts in the right lane and avoids blocks at 4 m in the right lane and 8 m in the left lane. Each lane is 0.40 m wide. The obstacle positions are defined in the Task 2 world file. The controller receives a forward range measurement and switches lanes when the range drops below its trigger threshold.
 
 ## Repository layout
